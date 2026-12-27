@@ -4,7 +4,6 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/naveen-kumar-19077712a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.nirmaanai.co.in/portfolio"><img src="https://img.shields.io/badge/Portfolio-Visit-fbbf24?style=for-the-badge&logo=googlechrome&logoColor=0b1020" alt="Portfolio" /></a>
   <a href="https://heliovoy.com"><img src="https://img.shields.io/badge/Helio_Voyage-heliovoy.com-f59e0b?style=for-the-badge" alt="Helio Voyage" /></a>
   <img src="https://komarev.com/ghpvc/?username=NaveenKumar-1209&style=for-the-badge&color=0b1020&label=Profile+views" alt="Profile views" />
 </p>
@@ -15,6 +14,7 @@
 
 I'm a **frontend developer** from New Delhi who loves turning ideas into fast, interactive web apps. I work mostly with **React and JavaScript**, and I build the backend with **Node.js, Express and MongoDB** when a project needs one.
 
+- 🤖 Frontend engineer on **SuperOS** and **Superreach**, AI platforms for autonomous work
 - 🚀 Founder of **[Helio Voyage](https://heliovoy.com)**, an IT services studio building web apps, websites and software for growing businesses
 - ⚛️ Building responsive, accessible UIs with React, Redux, Material UI and Tailwind CSS
 - 🌱 Currently going deeper into **Next.js** and advanced **Redux** patterns
@@ -26,6 +26,25 @@ I'm a **frontend developer** from New Delhi who loves turning ideas into fast, i
 <p>
   <img src="https://skillicons.dev/icons?i=js,html,css,react,redux,materialui,tailwind,vite,nodejs,express,mongodb,git,github,vscode&perline=7" alt="JavaScript, HTML, CSS, React, Redux, Material UI, Tailwind CSS, Vite, Node.js, Express, MongoDB, Git, GitHub, VS Code" />
 </p>
+
+### 💼 Products I help build at [Superreach](https://superreach.com)
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🪐 <a href="https://superreach.com/product">SuperOS</a></h4>
+      <b>The operating system for your autonomous AI team.</b><br/>
+      AI agents plan the work, do the work and keep people in the loop. Agents get roles and guardrails, everything is orchestrated from one chat, and key decisions are approved in a single tap.<br/><br/>
+      <code>Next.js</code> <code>React</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>TanStack Query</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🌐 <a href="https://superreach.com">Superreach</a></h4>
+      <b>The network for autonomous work.</b><br/>
+      One AI system instead of twenty scattered tools. It connects AI agents and people across a company, plugs into any system with an API, and keeps every action governed and auditable.<br/><br/>
+      <code>React</code> <code>Next.js</code> <code>TypeScript</code> <code>Radix UI</code> <code>Socket.IO</code>
+    </td>
+  </tr>
+</table>
 
 ### 🌌 Featured work
 
